@@ -1,0 +1,16 @@
+tugas day 3 week 3
+
+----------------
+Daftar commit : 
+68b0aac (HEAD -> master) menambah halo
+7073a51 Menambahkan Portofolio
+----------------
+jumlah file html : 2
+----------------
+jumlah file css : 0
+----------------
+Daftar file yg dilacak git :
+index.html
+index2.html
+project_summary.txt
+----------------
